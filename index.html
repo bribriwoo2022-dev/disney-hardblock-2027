@@ -134,6 +134,17 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);color:v
   .chips{grid-template-columns:repeat(7,minmax(0,1fr))}
   .hero .lede{font-size:16px}
 }
+
+.photo{margin:16px 0 0}
+.photo img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)}
+.photo figcaption{margin-top:8px;font-size:16px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;border:1px solid var(--line);display:block}
+.gallery figcaption{margin-top:8px;font-size:16px;color:var(--muted);line-height:1.5}
+.gallery figcaption b{display:block;font-size:20px;font-weight:700;color:var(--ink);margin-bottom:4px}
+@media (max-width:900px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.gallery{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -240,6 +251,10 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);color:v
     <div class="eyebrow">선박 정보</div>
     <h2>디즈니 어드벤처호 알아두기</h2>
     <p class="sub">객실 상담과 설명에 필요한 기본 제원·객실·데크 구성.<span class="ln">출처: 디즈니 크루즈 공식, CruiseMapper, Favorite Grampy Travels (2026-12-30 조회).</span></p>
+    <figure class="photo">
+      <img src="images/ship-hero.jpg" alt="디즈니 어드벤처호 외관" width="1600" height="900" loading="lazy">
+      <figcaption>디즈니 어드벤처호 (Disney Adventure) · 208,000GT · 싱가포르 마리나베이 출항</figcaption>
+    </figure>
     <div class="facts" style="grid-template-columns:repeat(4,minmax(0,1fr))">
       <div class="fact"><dt>총톤수</dt><dd>208,000 GT</dd></div>
       <div class="fact"><dt>승객·승무원</dt><dd>약 6,700 / 2,100명</dd></div>
@@ -263,11 +278,25 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);color:v
         </table>
       </div>
       <p class="sub">모든 객실에 분리형 욕실, 침대 밑 수납, 접이식 베드가 기본이고 24시간 룸서비스·전담 하우스키핑이 제공됩니다.</p>
+      <div class="gallery">
+        <figure><img src="images/room-inside.jpg" alt="디즈니 어드벤처호 인사이드 객실" width="940" height="788" loading="lazy"><figcaption><b>인사이드</b>창문 없는 안쪽 객실, 2~4명</figcaption></figure>
+        <figure><img src="images/room-oceanview.jpg" alt="디즈니 어드벤처호 오션뷰 객실" width="1200" height="675" loading="lazy"><figcaption><b>오션뷰</b>창문 있는 객실, 4명</figcaption></figure>
+        <figure><img src="images/room-veranda.jpg" alt="디즈니 어드벤처호 베란다 객실" width="700" height="525" loading="lazy"><figcaption><b>베란다</b>개인 발코니, 4명</figcaption></figure>
+        <figure><img src="images/room-concierge.jpg" alt="디즈니 어드벤처호 컨시어지 스위트" width="800" height="445" loading="lazy"><figcaption><b>컨시어지</b>전용 라운지·스위트, 4~6명</figcaption></figure>
+      </div>
     </div>
 
     <div class="panel" style="margin-top:16px">
       <h3>데크별 구성</h3>
       <p class="sub">데크는 1~20번까지이고 14번이 없어 19개입니다.<span class="ln">객실은 9~13·15~18 데크에 모두 2,111실이 있습니다.</span></p>
+      <figure class="photo">
+        <a href="images/deck-plan.jpg" target="_blank" rel="noopener"><img src="images/deck-plan.jpg" alt="디즈니 어드벤처호 데크 플랜" width="1800" height="1157" loading="lazy"></a>
+        <figcaption>데크 플랜 (이미지를 누르면 크게 열립니다)</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="images/deck-profile.jpg" alt="디즈니 어드벤처호 데크 단면 구성" width="1600" height="622" loading="lazy">
+        <figcaption>데크 단면 구성</figcaption>
+      </figure>
       <div class="table-wrap">
         <table>
           <thead><tr><th>데크</th><th>주요 시설</th><th>객실</th></tr></thead>
